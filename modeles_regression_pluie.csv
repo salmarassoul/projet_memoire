@@ -1,0 +1,7 @@
+Modèle,MAE (mm),MSE (mm²),RMSE (mm),R² Score
+MLP (Réseau de Neurones),2.6052,48.7104,6.9793,0.304
+Gradient Boosting,2.6598,51.8533,7.2009,0.2591
+Random Forest,2.6941,52.3613,7.2361,0.2519
+Régression Linéaire,3.2967,56.7229,7.5315,0.1895
+SVM (SVR),2.3093,66.3612,8.1462,0.0518
+Arbre de Décision,2.9595,82.6348,9.0904,-0.1807
