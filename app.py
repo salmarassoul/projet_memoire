@@ -7,10 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1DrDNoTb--xTlQ3ZVSkMfZcM0fLypx9y7
 """
 
-!pip install -q streamlit
-!npm install -g localtunnel
-
-
 from pathlib import Path
 import joblib
 import pandas as pd
