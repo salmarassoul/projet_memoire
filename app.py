@@ -207,8 +207,6 @@ with onglet_scores:
     st.info("Fichier `modeles_regression_pluie.csv` non trouvé.")
 
 
-# Lancer Streamlit en arrière-plan
-!streamlit run app.py &> /dev/null &
 
 # Ouvrir le tunnel Ngrok
 public_url = ngrok.connect(8501)
@@ -216,9 +214,4 @@ print(f"🔗 Votre application est accessible ici : {public_url}")
 
 !curl ipv4.icanhazip.com
 
-!streamlit run app.py
 
-!streamlit run app.py &> /dev/null & npx localtunnel --port 8501
-
-!pwd
-!ls -la
