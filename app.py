@@ -10,7 +10,6 @@ Original file is located at
 !pip install -q streamlit
 !npm install -g localtunnel
 
-!pip install pyngrok -q
 
 from pathlib import Path
 import joblib
@@ -211,10 +210,6 @@ with onglet_scores:
   else:
     st.info("Fichier `modeles_regression_pluie.csv` non trouvé.")
 
-from pyngrok import ngrok
-
-# Remplacez YOUR_AUTHTOKEN par le jeton copié sur ngrok.com
-!ngrok config add-authtoken 3JppP1wG6jEgD4wdzntsejumVcc_3KWzHhy8TmwFSQKuGLGVa
 
 # Lancer Streamlit en arrière-plan
 !streamlit run app.py &> /dev/null &
