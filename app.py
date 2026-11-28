@@ -208,10 +208,4 @@ with onglet_scores:
 
 
 
-# Ouvrir le tunnel Ngrok
-public_url = ngrok.connect(8501)
-print(f"🔗 Votre application est accessible ici : {public_url}")
-
-!curl ipv4.icanhazip.com
-
 
